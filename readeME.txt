@@ -1,0 +1,1 @@
+o codigo nao precisa de nada nada instalado alem do python convencional
